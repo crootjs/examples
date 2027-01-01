@@ -118,3 +118,6 @@ code {
     border-radius: 4px;
     font-size: 14px;
 }
+
+/* Lebar bawaan input berkas di Safari melebihi layar ponsel. */
+input[type="file"] { max-width: 100%; box-sizing: border-box; }
