@@ -5,8 +5,8 @@ import {
     getValue,
     getFileSize,
     onClick,
-  } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
-  import { postFile } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/api.min.js";
+  } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
+  import { postFile } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js";
 
   onClick("uploadbutton", uploadImage);
 

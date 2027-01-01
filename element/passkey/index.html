@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk dengan passkey + CrootJS</title>
+  <meta name="description" content="Mendaftar dan masuk dengan sidik jari, wajah, atau PIN perangkat (passkey, WebAuthn) memakai passkey.js dari CrootJS.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/croot.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/passkey.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/storage.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js">
+  <script type="module" src="index.js"></script>
+</head>
+<body>
+  <main class="container stack">
+    <header class="stack">
+      <h1>Masuk dengan passkey + CrootJS</h1>
+      <p class="muted">
+        <code>passkey.js</code> meminta sidik jari, wajah, atau PIN perangkat Anda sebagai pengganti kata sandi.
+      </p>
+    </header>
+
+    <p class="alert">
+      <strong>Server di halaman ini simulasi.</strong> <code>simulasi.js</code> memeriksa tanda tangannya di browser supaya contoh ini
+      bisa dicoba. Di aplikasi sungguhan pemeriksaan itu <strong>wajib di server</strong>, dengan library seperti go-webauthn,
+      SimpleWebAuthn, atau py_webauthn.
+    </p>
+
+    <section class="card stack" aria-labelledby="coba-judul">
+      <h2 id="coba-judul">Coba</h2>
+      <ol>
+        <li>Daftarkan passkey. Perangkat Anda meminta sidik jari, wajah, atau PIN.</li>
+        <li>Masuk dengan passkey yang baru dibuat.</li>
+      </ol>
+      <div class="cluster">
+        <button type="button" id="daftar" disabled>Daftarkan passkey</button>
+        <button type="button" id="masuk" class="secondary" disabled>Masuk dengan passkey</button>
+      </div>
+      <p id="keadaan" role="status">Memeriksa perangkat…</p>
+    </section>
+
+    <section class="card stack" aria-labelledby="simpan-judul">
+      <h2 id="simpan-judul">Yang tersimpan</h2>
+      <p>
+        Passkey dengan nama "Contoh CrootJS" tersimpan di pengelola kata sandi perangkat Anda, dan kunci publiknya di localStorage
+        halaman ini. Tidak ada yang dikirim ke server. Hapus passkey-nya lewat pengaturan kata sandi perangkat atau browser.
+      </p>
+      <div class="cluster">
+        <button type="button" id="lupakan" class="secondary">Lupakan kunci publik di halaman ini</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+main {
+    max-width: 44rem;
+    padding-block: 2rem;
+}
+
+/* Tinggi awal supaya halaman tidak melompat ketika jawaban mulai mengalir. Tabel yang lebih lebar
+   dari layar ponsel digulir di dalam jawaban, bukan melebarkan halaman. */
+.jawaban {
+    min-height: 12rem;
+    overflow-x: auto;
+}
+
+.suntingan {
+    overflow-wrap: anywhere;
+}

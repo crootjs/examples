@@ -56,7 +56,7 @@ html file
 get.js
 
 ```js
-import { getJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/api.min.js";
+import { getJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js";
 import {URLGeoJson,responseData} from "./getfunction.js";
 
 getJSON(URLGeoJson,responseData);
@@ -65,7 +65,7 @@ getJSON(URLGeoJson,responseData);
 getfunction.js
 
 ```js
-import { addChild } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { addChild } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 
 export let URLGeoJson = "./data.json";
 export let tableTag="tr";
@@ -128,7 +128,7 @@ html
 get.js
 
 ```js
-import { getJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/api.min.js";
+import { getJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js";
 import {URLGeoJson,responseData} from "./getfunction.js";
 
 getJSON(URLGeoJson,responseData);
@@ -137,7 +137,7 @@ getJSON(URLGeoJson,responseData);
 getfunction.js
 
 ```js
-import { addChild } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { addChild } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 
 export let URLGeoJson = "https://asia-southeast2-awangga.cloudfunctions.net/petapedia";
 export let tableTag="tr";
@@ -211,7 +211,7 @@ html file
 post.js
 
 ```js
-import { onClick } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { onClick } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 import PostSignUp from "./postfunction.js";
 
 onClick("button",PostSignUp);
@@ -220,8 +220,8 @@ onClick("button",PostSignUp);
 postfunction.js
 
 ```js
-import { setInner,getValue } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
-import { postJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/api.min.js";
+import { setInner,getValue } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
+import { postJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js";
 
 export default function PostSignUp(){
     let target_url = "https://eol0j1lmdtbpzp.m.pipedream.net";
@@ -294,7 +294,7 @@ html file
 post.js
 
 ```js
-import { onClick } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { onClick } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 import PostSignUp from "./postfunction.js";
 
 onClick("button",PostSignUp);
@@ -302,9 +302,9 @@ onClick("button",PostSignUp);
 
 postfunction.js
 ```js
-import { setInner,getValue } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
-import { postJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/api.min.js";
-import { setCookieWithExpireHour } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/cookie.min.js";
+import { setInner,getValue } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
+import { postJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js";
+import { setCookieWithExpireHour } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/cookie.js";
 
 export default function PostSignUp(){
     let target_url = "https://asia-southeast2-awangga.cloudfunctions.net/petapedia-post";
@@ -332,3 +332,9 @@ function responseData(response){
     setCookieWithExpireHour("token",response.data.token,2);
 }
 ```
+
+## Jawaban Mengalir (Streaming)
+
+[Demo](./stream/) - [Source Code](https://github.com/crootjs/examples/tree/main/api/stream)
+
+`streamText` dan `readStream` dari `stream.js` (lib 0.0.44): jawaban AI kata demi kata (disimulasikan) dan suntingan Wikipedia yang sedang terjadi (sungguhan).

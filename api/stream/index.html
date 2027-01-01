@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jawaban mengalir + CrootJS</title>
+  <meta name="description" content="Menampilkan jawaban AI kata demi kata dan data langsung dari server dengan stream.js dari CrootJS.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/croot.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/stream.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/form.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/markdown.js">
+  <script type="module" src="index.js"></script>
+</head>
+<body>
+  <main class="container stack">
+    <header class="stack">
+      <h1>Jawaban mengalir + CrootJS</h1>
+      <p class="muted">
+        <code>stream.js</code> membaca jawaban server sedikit demi sedikit sambil datang.
+      </p>
+    </header>
+
+    <section class="card stack" aria-labelledby="tanya-judul">
+      <h2 id="tanya-judul">Jawaban AI, kata demi kata</h2>
+      <p class="alert">
+        <strong>Simulasi:</strong> tidak ada model AI di balik halaman ini. <code>simulasi.js</code> mengirim jawaban tetap
+        dalam format yang sama dengan API sungguhan. Di aplikasi Anda, ganti alamatnya dengan server Anda sendiri;
+        kunci API tidak boleh ada di browser.
+      </p>
+      <form id="tanya" class="stack">
+        <div>
+          <label for="pertanyaan">Pertanyaan</label>
+          <textarea id="pertanyaan" name="pertanyaan" rows="2" required>Apa bedanya stream.js dengan EventSource?</textarea>
+        </div>
+        <div class="cluster">
+          <button type="submit">Kirim</button>
+          <button type="button" id="berhenti" class="secondary" disabled>Berhenti</button>
+        </div>
+      </form>
+      <div id="jawaban" class="jawaban" aria-live="polite"></div>
+      <p id="keadaan" class="muted" role="status"></p>
+    </section>
+
+    <section class="card stack" aria-labelledby="langsung-judul">
+      <h2 id="langsung-judul">Data langsung: suntingan Wikipedia</h2>
+      <p>
+        Sungguhan, dari <a href="https://wikitech.wikimedia.org/wiki/Event_Platform/EventStreams_HTTP_Service">Wikimedia EventStreams</a>:
+        artikel di semua bahasa yang sedang disunting saat ini. Aliran berhenti sendiri setelah 20 suntingan.
+      </p>
+      <div class="cluster">
+        <button type="button" id="mulai">Mulai</button>
+        <button type="button" id="setop" class="secondary" disabled>Berhenti</button>
+      </div>
+      <p id="status-langsung" class="muted" role="status">Belum tersambung.</p>
+      <ol id="suntingan" class="suntingan"></ol>
+    </section>
+  </main>
+</body>
+</html>

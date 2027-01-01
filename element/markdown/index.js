@@ -1,5 +1,5 @@
-import { renderMarkdown, getMarkdown } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/markdown.min.js";
-import { debounce } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/debounce.min.js";
+import { renderMarkdown, getMarkdown } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/markdown.js";
+import { debounce } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/debounce.js";
 
 const source = document.getElementById("source");
 const headingIds = document.getElementById("heading-ids");

@@ -1,6 +1,6 @@
-import { getJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/api.min.js";
-import { setInnerText } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
-import { createTable } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/table.min.js";
+import { getJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js";
+import { setInnerText } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
+import { createTable } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/table.js";
 
 const tanggal = new Intl.DateTimeFormat("id-ID", { day: "numeric", month: "short", year: "numeric" });
 

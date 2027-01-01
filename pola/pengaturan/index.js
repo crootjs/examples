@@ -1,6 +1,6 @@
 import { currentTheme, currentMode, setTheme, setMode } from "../tema.js";
-import { handleForm } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/form.min.js";
-import { toastInfo, toastSuccess } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/toast.min.js";
+import { handleForm } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/form.js";
+import { toastInfo, toastSuccess } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/toast.js";
 
 handleForm("form-profil", () => toastSuccess("Contoh: profil tidak dikirim ke server."));
 

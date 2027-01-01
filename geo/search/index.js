@@ -1,7 +1,7 @@
 // Pencarian tempat dan alamat: kotak pencarian di peta, dan alamat dari titik yang diklik.
-import { createMap, onMapClick, showPopup } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/map.min.js";
-import { addSearchControl, reverseGeocode } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/mapsearch.min.js";
-import { setInnerText } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { createMap, onMapClick, showPopup } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/map.js";
+import { addSearchControl, reverseGeocode } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/mapsearch.js";
+import { setInnerText } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 
 createMap("map", { center: [107.6098, -6.9147], zoom: 13 });
 

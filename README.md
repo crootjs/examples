@@ -31,18 +31,18 @@ Please follow every step in every section :
 - [Landing page](./pola/landing/): judul, tempat tangkapan layar, daftar fitur, tanya jawab, footer
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/croot.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/ui.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/themes.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/croot.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/ui.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/themes.css">
 ```
 
-Styling: [croot.css showcase](./css/) — the 2 KB CSS framework used by the examples, plus the gallery of the 49 `icons.css` icons (`<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/croot.min.css">`).
+Styling: [croot.css showcase](./css/) — the 2 KB CSS framework used by the examples, plus the gallery of the 49 `icons.css` icons (`<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/croot.css">`).
 
 ## Cookies based User Session Handling
 To check the login cookies and redirect to the login page if the login cookie doesn't exist
 ```js
-import {getCookie} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/cookie.min.js";
-import {redirect} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/url.min.js";
+import {getCookie} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/cookie.js";
+import {redirect} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/url.js";
 
 //check if login cookies is exist
 if(!getCookie("login")){
@@ -53,9 +53,9 @@ if(!getCookie("login")){
 ## Form Handling
 Get data from Form and Post to the server
 ```js
-import {onClick,getValue} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
-import {postJSON} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/api.min.js";
-import {getCookie} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/cookie.min.js";
+import {onClick,getValue} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
+import {postJSON} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js";
+import {getCookie} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/cookie.js";
 
 onClick("submit",PostSignUp);
 
@@ -81,7 +81,7 @@ function responseFunction(response){
 ## Async Handling
 This is a sample of a four-step run of the js command, where js can be run in serial and parallel mode:
 ```js
-import {addCSS, addJS, runAfterDOM, runAfterAll} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import {addCSS, addJS, runAfterDOM, runAfterAll} from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 // Step 1: run and wait until finish execute
 await addCSS("https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css");
 // Step 2: Just run without waiting until finished, immediately go to the next step

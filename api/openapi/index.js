@@ -1,5 +1,5 @@
-import { renderOpenAPI } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/openapi.min.js";
-import { onChange, getValue } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { renderOpenAPI } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/openapi.js";
+import { onChange, getValue } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 
 let tampilan = null;
 let giliran = 0;

@@ -1,5 +1,5 @@
-import { startRouter } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/router.min.js";
-import { getJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/api.min.js";
+import { startRouter } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/router.js";
+import { getJSON } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js";
 
 // Membuat elemen dengan teks lewat textContent, supaya isi dari URL atau data tidak pernah
 // dibaca sebagai HTML.

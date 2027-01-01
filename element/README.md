@@ -21,7 +21,22 @@ mode server yang disimulasikan.
 [Demo](./chart/) and [Source Code](https://github.com/crootjs/examples/tree/main/element/chart)
 
 Grafik batang, garis, dan donat dari `chart.js` (lib 0.0.33) dengan data contoh, tombol
-ganti data, batang bertumpuk, dan mode gelap. Tooltip juga muncul dengan keyboard.
+ganti data, batang bertumpuk, dan mode gelap. Tooltip juga muncul dengan keyboard. Batang
+horizontal (lib 0.0.44) untuk label panjang seperti pertanyaan survei.
+
+## Pilihan yang bisa dicari
+
+[Demo](./combobox/) and [Source Code](https://github.com/crootjs/examples/tree/main/element/combobox)
+
+`combobox.js` (lib 0.0.44), pengganti Select2: `<select>` yang bisa dicari, pilihan ganda, dan
+pilihan dari server (judul artikel Wikipedia), bersama validasi `form.js`.
+
+## Masuk dengan passkey
+
+[Demo](./passkey/) and [Source Code](https://github.com/crootjs/examples/tree/main/element/passkey)
+
+`passkey.js` (lib 0.0.44): mendaftar dan masuk dengan sidik jari, wajah, atau PIN perangkat.
+Servernya disimulasikan di browser; di aplikasi sungguhan tanda tangan wajib diperiksa di server.
 
 ## Editor Markdown
 
@@ -38,7 +53,7 @@ dengan `getMarkdown`, dan bukti bahwa HTML atau tautan `javascript:` di masukan 
 sebagai SVG.
 
 ```js
-import { renderQR } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/qr.min.js";
+import { renderQR } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/qr.js";
 
 renderQR("qr", "https://croot.js.org", { label: "Kode QR ke croot.js.org" });
 ```
@@ -60,7 +75,7 @@ papan tersimpan dengan `storage.js`, tampilan dari `croot.css`.
 kata sandi, minimal satu minat), dan `fillForm` untuk mengisi form dari data.
 
 ```js
-import { handleForm } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/form.min.js";
+import { handleForm } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/form.js";
 
 handleForm("daftar", (data) => console.log(data), {
     rules: { ulang: (value, all) => (value !== all.sandi ? "Kata sandi tidak sama." : null) },
@@ -76,7 +91,7 @@ validasi, dan request-nya. Paket npm SweetAlert2 hanya mengirim JS lewat ES
 module, jadi CSS-nya dimuat terpisah dengan `addCSS()`.
 
 ```js
-import { onClick, getValue, addCSS } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { onClick, getValue, addCSS } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 import Swal from "https://cdn.jsdelivr.net/npm/sweetalert2@11/src/sweetalert2.js";
 
 await addCSS("https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.css");
@@ -124,8 +139,8 @@ index.html
 ```
 setinner.js  
 ```js
-import { setInner } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
-import * as croot from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { setInner } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
+import * as croot from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 
 
 setInner("demo","Dari croot.js import fungsi");
@@ -154,8 +169,8 @@ index.html
 
 index.js  
 ```js
-import { setInner } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
-import * as croot from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { setInner } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
+import * as croot from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 
 
 setInner("demo","anu");

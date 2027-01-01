@@ -1,6 +1,6 @@
-import { createChart } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/chart.min.js";
-import { onClick, setInnerText } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
-import { getLocal, setLocal } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/storage.min.js";
+import { createChart } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/chart.js";
+import { onClick, setInnerText } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
+import { getLocal, setLocal } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/storage.js";
 
 // Dua set data contoh (karangan) supaya tombol "Ganti data contoh" memperlihatkan update().
 const BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
@@ -40,6 +40,25 @@ const donat = createChart("grafik-donat", {
     labels: JALUR,
     series: [{ name: "Pendaftar", values: CONTOH[set].jalur }],
     format: n => n.toLocaleString("id-ID") + " orang"
+});
+
+createChart("grafik-survei", {
+    type: "bar",
+    horizontal: true,
+    stacked: true,
+    title: "Contoh: hasil survei kepuasan layanan akademik",
+    labels: [
+        "Informasi jadwal kuliah mudah ditemukan",
+        "Dosen pembimbing akademik mudah dihubungi ketika saya membutuhkan bantuan",
+        "Proses pengisian rencana studi berjalan lancar",
+        "Fasilitas laboratorium sesuai dengan kebutuhan praktikum"
+    ],
+    series: [
+        { name: "Setuju", values: [72, 58, 41, 65] },
+        { name: "Netral", values: [18, 27, 30, 22] },
+        { name: "Tidak setuju", values: [10, 15, 29, 13] }
+    ],
+    format: n => n + "%"
 });
 
 onClick("ganti", () => {

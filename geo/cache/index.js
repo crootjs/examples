@@ -1,6 +1,6 @@
-import { createMap } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/map.min.js";
-import { cachedTiles } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/mapcache.min.js";
-import { onClick, setInnerText } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/element.min.js";
+import { createMap } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/map.js";
+import { cachedTiles } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/mapcache.js";
+import { onClick, setInnerText } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js";
 
 const tiles = cachedTiles(undefined, { name: "contoh-crootjs-osm" });
 createMap("map", { tiles, center: [107.6098, -6.9147], zoom: 15 });

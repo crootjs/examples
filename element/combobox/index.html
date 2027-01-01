@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilihan yang bisa dicari + CrootJS</title>
+  <meta name="description" content="Select dengan pencarian, pilihan ganda, dan pilihan dari server memakai combobox.js dari CrootJS, tanpa Select2 atau jQuery.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/croot.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/api.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/storage.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/combobox.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/element.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/form.js">
+  <script type="module" src="index.js"></script>
+</head>
+<body>
+  <main class="container stack">
+    <header class="stack">
+      <h1>Pilihan yang bisa dicari + CrootJS</h1>
+      <p class="muted">
+        <code>combobox.js</code> mengubah <code>&lt;select&gt;</code> biasa menjadi daftar yang bisa dicari dengan mengetik.
+        <code>&lt;select&gt;</code> aslinya tetap memegang nilai, jadi form dan validasinya tidak berubah.
+      </p>
+    </header>
+
+    <form id="biodata" class="card stack" novalidate>
+      <div>
+        <label for="kota">Kabupaten/kota asal</label>
+        <select id="kota" name="kota" required>
+          <option value="">Pilih kabupaten/kota</option>
+          <optgroup label="Jawa Barat: kabupaten">
+            <option>Kabupaten Bandung</option>
+            <option>Kabupaten Bandung Barat</option>
+            <option>Kabupaten Bekasi</option>
+            <option>Kabupaten Bogor</option>
+            <option>Kabupaten Ciamis</option>
+            <option>Kabupaten Cianjur</option>
+            <option>Kabupaten Cirebon</option>
+            <option>Kabupaten Garut</option>
+            <option>Kabupaten Indramayu</option>
+            <option>Kabupaten Karawang</option>
+            <option>Kabupaten Kuningan</option>
+            <option>Kabupaten Majalengka</option>
+            <option>Kabupaten Pangandaran</option>
+            <option>Kabupaten Purwakarta</option>
+            <option>Kabupaten Subang</option>
+            <option>Kabupaten Sukabumi</option>
+            <option>Kabupaten Sumedang</option>
+            <option>Kabupaten Tasikmalaya</option>
+          </optgroup>
+          <optgroup label="Jawa Barat: kota">
+            <option>Kota Bandung</option>
+            <option>Kota Banjar</option>
+            <option>Kota Bekasi</option>
+            <option>Kota Bogor</option>
+            <option>Kota Cimahi</option>
+            <option>Kota Cirebon</option>
+            <option>Kota Depok</option>
+            <option>Kota Sukabumi</option>
+            <option>Kota Tasikmalaya</option>
+          </optgroup>
+        </select>
+        <small>Coba ketik "band kab": urutan kata bebas.</small>
+      </div>
+
+      <div>
+        <label for="minat">Minat (boleh lebih dari satu)</label>
+        <select id="minat" name="minat" multiple>
+          <option>Basis data</option>
+          <option>Grafika komputer</option>
+          <option>Jaringan komputer</option>
+          <option>Keamanan siber</option>
+          <option>Pemrograman web</option>
+          <option>Pembelajaran mesin</option>
+          <option>Sistem informasi geografis</option>
+          <option>Statistika</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="artikel">Artikel Wikipedia favorit</label>
+        <select id="artikel" name="artikel">
+          <option value="">Cari judul artikel</option>
+        </select>
+        <small>Pilihannya dicari langsung ke id.wikipedia.org saat Anda mengetik.</small>
+      </div>
+
+      <div class="cluster">
+        <button type="submit">Simpan</button>
+        <button type="reset" class="secondary">Kosongkan</button>
+      </div>
+    </form>
+
+    <section class="card stack" aria-labelledby="hasil-judul">
+      <h2 id="hasil-judul">Data yang akan dikirim</h2>
+      <pre id="hasil" role="status">Belum disimpan. Form ini tidak mengirim apa pun ke server.</pre>
+    </section>
+  </main>
+</body>
+</html>

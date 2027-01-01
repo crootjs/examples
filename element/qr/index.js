@@ -1,5 +1,5 @@
-import { qrSVG } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/qr.min.js";
-import { debounce } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/debounce.min.js";
+import { qrSVG } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/qr.js";
+import { debounce } from "https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.44/min/debounce.js";
 
 const input = document.getElementById("isi");
 const level = document.getElementById("ecc");

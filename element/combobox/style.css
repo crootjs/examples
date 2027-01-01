@@ -1,0 +1,8 @@
+main {
+    max-width: 40rem;
+    padding-block: 2rem;
+}
+
+#hasil {
+    white-space: pre-wrap;
+}
